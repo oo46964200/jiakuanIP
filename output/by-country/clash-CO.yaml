@@ -43,7 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 78.105.114.8
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
